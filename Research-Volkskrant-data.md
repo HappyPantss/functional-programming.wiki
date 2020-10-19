@@ -3,7 +3,7 @@ All the research about parking cars/
 
 ## Datasets
 ### Open Data Parkeren: TIJDVAK [Dataset]<br>
-**Variables w/ data-type:**<br><br>
+**Variables w/ data-type:**<br>
 AreaManagerId - Integer<br>
 RegulationId - String<br>
 StartDateTimeFram - String<br>
@@ -27,6 +27,12 @@ MinParkingIntererruption - Integer<br>
 ### Open Data Parkeren: GEBIED
 ### Open Data Parkeren: KAART VERKOOPPUNTEN [Kaart]
 **Variables w/ data-type:**<br>
+AreaManagerId - Integer
+SellingPointId - Integer
+StartDateSellingPoint - String
+EndDateSellingPoint - String
+SellingPointDesc - String
+Location - Location
 
 **Acces:**
 
