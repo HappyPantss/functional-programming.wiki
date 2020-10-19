@@ -59,3 +59,6 @@ Frequentie:
 ### NPR Regelingen Utrecht
 
 ## Interesting findings
+
+Sources:
+RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opendata.rdw.nl/browse?category=Parkeren&provenance=official
