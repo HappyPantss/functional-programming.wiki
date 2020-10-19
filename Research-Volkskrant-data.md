@@ -25,7 +25,13 @@ MinParkingIntererruption - Integer<br>
 ### Open Data Parkeren: GEBIED REGELING
 ### Open Data Parkeren: PARKEERGEBIED
 ### Open Data Parkeren: GEBIED
-### Open Data Parkeren: KAART VERKOOPPUNTEN
+### Open Data Parkeren: KAART VERKOOPPUNTEN [Kaart]
+**Variables w/ data-type:**<br>
+
+**Acces:**
+
+**Frequentie:**
+
 ### Open Data Parkeren: TARIEFDEEL
 ### Open Data Parkeren: SPECIFICATIES PARKEERGEBIED
 ### Open Data Parkeren: DEMO KAART
