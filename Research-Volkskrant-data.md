@@ -2,19 +2,19 @@
 All the research about parking cars/
 
 ## Datasets
-### Open Data Parkeren: TIJDVAK [Dataset]
-Variables w/ data-type:
-AreaManagerId - Integer
-RegulationId - String
-StartDateTimeFram - String
-DayTimeFrame - String
-StartTimeTimeFrame - Integer
-EndTimeTimeFrame - Integer
-ClaimRightPossible - String
-FareCalculationCode - String
-MaxDurationRight - Integer
-EndDateTimeFram - String
-MinParkingIntererruption - Integer
+### **Open Data Parkeren: TIJDVAK [Dataset]**<br>
+Variables w/ data-type:<br>
+AreaManagerId - Integer<br>
+RegulationId - String<br>
+StartDateTimeFram - String<br>
+DayTimeFrame - String<br>
+StartTimeTimeFrame - Integer<br>
+EndTimeTimeFrame - Integer<br>
+ClaimRightPossible - String<br>
+FareCalculationCode - String<br>
+MaxDurationRight - Integer<br>
+EndDateTimeFram - String<br>
+MinParkingIntererruption - Integer<br>
 
 Acces:
 
