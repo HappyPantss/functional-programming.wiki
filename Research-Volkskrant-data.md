@@ -29,9 +29,7 @@ EndDateSellingPoint - String
 SellingPointDesc - String
 Location - Location
 
-**Acces:**
-
-**Frequentie:**
+![Special Day Pie Chart](https://i.imgur.com/XEeveg9.png)
 
 ### Open Data Parkeren: SPECIALE DAG [NL]/ SPECIAL DAY [EN]
 **Variables w/ data-type:**<br>
