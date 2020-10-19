@@ -48,7 +48,15 @@ Location - Location
 ### Open Data Parkeren: IN-UITGANG
 ### Open Data Parkeren: PARKING OPEN
 ### Open Data Parkeren: BETAALMETHODE GEBIED
-### Open Data Parkeren: SPECIALE DAG
+### Open Data Parkeren: SPECIALE DAG [NL]/ SPECIAL DAY [EN]
+**Variables w/ data-type:**<br>
+AreaManagerId - Integer
+DateSpecialDay - Integer
+NameSpecialDay - String
+
+![Special Day Pie Chart](https://i.imgur.com/NWmFwFG.png)
+This pie chart shows that people use parking lots the most on holidays (57%) . After that comes Koopzondag (Sunday shopping, 26%).
+
 ### GEO Carpool
 ### Open Data Parkeren: VERKOOPPUNT
 ### Open Data Parkeren: GPS-COÖRDINATEN PARKEERLOCATIE
