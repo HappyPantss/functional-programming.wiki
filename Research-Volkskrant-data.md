@@ -16,9 +16,9 @@ MaxDurationRight - Integer<br>
 EndDateTimeFram - String<br>
 MinParkingIntererruption - Integer<br>
 
-Acces:
+**Acces:**
 
-Frequentie:
+**Frequentie:**
 
 
 ### Open Data Parkeren: Index Statisch en Dynamisch
@@ -60,5 +60,5 @@ Frequentie:
 
 ## Interesting findings
 
-Sources:
+## Sources:<br>
 RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opendata.rdw.nl/browse?category=Parkeren&provenance=official
