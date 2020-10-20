@@ -22,14 +22,16 @@ MinParkingIntererruption - Integer<br>
 
 ### Open Data Parkeren: KAART VERKOOPPUNTEN [Kaart]
 **Variables w/ data-type:**<br>
-AreaManagerId - Integer
-SellingPointId - Integer
-StartDateSellingPoint - String
-EndDateSellingPoint - String
-SellingPointDesc - String
+AreaManagerId - Integer<br>
+SellingPointId - Integer<br>
+StartDateSellingPoint - String<br>
+EndDateSellingPoint - String<br>
+SellingPointDesc - String<br>
 Location - Location
 
 ![Special Day Pie Chart](https://i.imgur.com/XEeveg9.png)
+
+It's interesting to see that the most parking lots are in the big cities like Amsterdam, Rotterdam and Den Haag (The Hague)
 
 ### Open Data Parkeren: SPECIALE DAG [NL]/ SPECIAL DAY [EN]
 **Variables w/ data-type:**<br>
