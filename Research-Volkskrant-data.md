@@ -1,5 +1,5 @@
 # Research Volkskrant data 'De auto in de stad [NL]' / 'The car in the city [EN]'.
-All the research about parking cars/
+All the research about parking cars in the city.
 
 ## Datasets
 ### Open Data Parkeren: TIJDVAK [Dataset]<br>
