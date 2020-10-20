@@ -16,10 +16,6 @@ MaxDurationRight - Integer<br>
 EndDateTimeFram - String<br>
 MinParkingIntererruption - Integer<br>
 
-**Acces:**
-
-**Frequentie:**
-
 ### Open Data Parkeren: KAART VERKOOPPUNTEN [Kaart]
 **Variables w/ data-type:**<br>
 AreaManagerId - Integer<br>
@@ -40,6 +36,7 @@ DateSpecialDay - Integer
 NameSpecialDay - String
 
 ![Special Day Pie Chart](https://i.imgur.com/NWmFwFG.png)
+
 This pie chart shows that people use parking lots the most on holidays (57%) . After that comes Koopzondag (Sunday shopping, 26%).
 
 ## Interesting findings
