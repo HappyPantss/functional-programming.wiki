@@ -31,8 +31,8 @@ It's interesting to see that the most parking lots are in the big cities like Am
 
 ### Open Data Parkeren: SPECIALE DAG [NL]/ SPECIAL DAY [EN]
 **Variables w/ data-type:**<br>
-AreaManagerId - Integer
-DateSpecialDay - Integer
+AreaManagerId - Integer<br>
+DateSpecialDay - Integer<br>
 NameSpecialDay - String
 
 ![Special Day Pie Chart](https://i.imgur.com/NWmFwFG.png)
