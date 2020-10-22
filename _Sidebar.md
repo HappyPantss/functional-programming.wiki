@@ -1,4 +1,4 @@
-##  Assignment
+# Assignment
 ### :house_with_garden: &nbsp; [Home](https://github.com/HappyPantss/functional-programming/wiki)<br>
 ### :pushpin: &nbsp; [Debrief](https://github.com/HappyPantss/functional-programming/wiki/Debrief)<br>
 ### :mag_right: &nbsp; [Research](https://github.com/HappyPantss/functional-programming/wiki/Research)<br>
