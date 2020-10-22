@@ -7,7 +7,7 @@ Kickoff Volkskrant. Researching the dataset. Getting to know my team. Explore th
 ### What did I do?
 Lecture on using the terminal. Exploring the dataset. Debriefing. Update wiki.
 
-### Stand Ups
+### :standing_person: Stand Ups
 We started the the stand up around 16:00. This stand up was given by Gijs.
 
 ## Day 3 - Wednesday 21-10-2020
