@@ -6,4 +6,3 @@
 
 ## Process
 ### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/functional-programming/wiki/Dailylog)<br>
-### :standing_person: &nbsp; [Stand Ups](https://github.com/HappyPantss/functional-programming/wiki)<br>
