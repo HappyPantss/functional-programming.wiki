@@ -1,5 +1,4 @@
-# Cleaning the data
-## Process
+# Process
 The first tries were difficult for me. I had to load the JSON file in my JS/HTML.
 
 With help from Jordy I got it to work using Node.js. The code is used to make it work looked like this:
