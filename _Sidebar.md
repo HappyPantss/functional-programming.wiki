@@ -5,5 +5,5 @@
 ### :broom: &nbsp; [Cleaning the Data](https://github.com/HappyPantss/functional-programming/wiki/Cleaning-the-Data)<br>
 
 ## Process
-### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/functional-programming/wiki)<br>
+### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/functional-programming/wiki/Dailylog)<br>
 ### :standing_person: &nbsp; [Stand Ups](https://github.com/HappyPantss/functional-programming/wiki)<br>
