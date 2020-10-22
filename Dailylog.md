@@ -3,8 +3,6 @@
 ### What did I do?
 Kickoff Volkskrant. Researching the dataset. Getting to know my team. Explore the dataset. Among Us.
 
-### Stand Ups
-
 ## Day 2 - Tuesday 20-10-2020
 ### What did I do?
 Lecture on using the terminal. Exploring the dataset. Debriefing. Update wiki.
