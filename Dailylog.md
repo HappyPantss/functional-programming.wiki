@@ -1,12 +1,13 @@
 # Week 1
 ## Day 1 - Monday 19-10-2020
 ### What did I do?
+Kickoff Volkskrant. Researching the dataset. Getting to know my team. Explore the dataset. Among Us.
 
 ### Stand Ups
 
 ## Day 2 - Tuesday 20-10-2020
 ### What did I do?
-
+Lecture on using the terminal. Exploring the dataset. Debriefing. Update wiki.
 
 ### Stand Ups
 We started the the stand up around 16:00. This stand up was given by Gijs.
