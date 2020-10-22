@@ -19,7 +19,7 @@ The stand up for today started at 16:00. This time it was with Laurens.
 
 ## Day 4 - Thursday 22-10-2020
 ### What did I do? :heavy_check_mark:
-At the start of the day I worked on my GitHub wiki. 
+At the start of the day I worked on my GitHub wiki. Updating code to clean eye colors. I fixed that you can type `npm run start` to run the python code.
 
 ### Stand Ups :standing_person:
 Chelsea was starting a meeting in our support group. She was asking what we were doing, and if we were running into problems. If so, we could tell it and she could help us. But I didn't run into some problems yet.
