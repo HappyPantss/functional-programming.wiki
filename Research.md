@@ -50,7 +50,19 @@ RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opend
 ## Have you found other data sources that may also be relevant?
 ## Mindmap about what does the car in my town evokes for me?
 ## Which stakeholders are there around this topic? What different wishes do they have?
-## Research questions
-1. Which parking is most used?
+
+## Research question(s)
+### 1. Which parking is most used?
+**Variables:**
+
+**Assumptions:**
+
 2. On which days are parking garages/ places most used?
-3. Are the places with charging stations only used by electric cars?
+**Variables:**
+
+**Assumptions:**
+
+### 3. Are the places with charging stations only used by electric cars?
+**Variables:**
+
+**Assumptions:**
