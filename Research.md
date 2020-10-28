@@ -44,7 +44,7 @@ This pie chart shows that people use parking lots the most on holidays (57%) . A
 ## Sources:<br>
 RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opendata.rdw.nl/browse?category=Parkeren&provenance=official
 
-## Research questions
+## Questions
 
 ### 1. How many park and ride parking spaces have been added in the past few years?
 **Variables:**
