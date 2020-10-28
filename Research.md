@@ -50,7 +50,7 @@ RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opend
 
 **Assumptions:**
 
-2. On which days are parking garages/ places most used?
+### 2. On which days are parking garages/ places most used?
 **Variables:**
 
 **Assumptions:**
