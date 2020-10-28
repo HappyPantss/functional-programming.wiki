@@ -28,3 +28,18 @@ Chelsea was starting a meeting in our support group. She was asking what we were
 ### What did I do? :heavy_check_mark:
 
 ### Stand Ups :standing_person:
+
+## Day 5 - Monday 26-10-2020
+### What did I do? :heavy_check_mark:
+
+### Stand Ups :standing_person:
+
+## Day 5 - Tuesday 27-10-2020
+### What did I do? :heavy_check_mark:
+
+### Stand Ups :standing_person:
+
+## Day 5 - Wednesday 28-10-2020
+### What did I do? :heavy_check_mark:
+
+### Stand Ups :standing_person:
