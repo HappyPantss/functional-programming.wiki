@@ -59,11 +59,7 @@ UsageId<br>
 AreaManagerId<br>
 AreaId<br>
 Location
+StartDataArea
 
 **Assumptions:**
 I think there will be a fair amount of Park and Ride places in North-Holland. There will be one year where there are a lot of park and ride spaces have been added.
-
-### 2. Which parking is most used?
-**Variables:**
-
-**Assumptions:**
