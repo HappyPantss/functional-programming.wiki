@@ -44,13 +44,6 @@ This pie chart shows that people use parking lots the most on holidays (57%) . A
 ## Sources:<br>
 RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opendata.rdw.nl/browse?category=Parkeren&provenance=official
 
-# What is inside the dataset?
-## Do you know if you can compare areas in a way that an end user understands?
-## Can you compare things over time?
-## Have you found other data sources that may also be relevant?
-## Mindmap about what does the car in my town evokes for me?
-## Which stakeholders are there around this topic? What different wishes do they have?
-
 ## Research question(s)
 ### 1. Which parking is most used?
 **Variables:**
