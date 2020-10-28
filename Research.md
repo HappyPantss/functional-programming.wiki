@@ -44,18 +44,26 @@ This pie chart shows that people use parking lots the most on holidays (57%) . A
 ## Sources:<br>
 RDW. (z.d.). Open Data Parkeren. Geraadpleegd 19 oktober 2020, van https://opendata.rdw.nl/browse?category=Parkeren&provenance=official
 
-## Research question(s)
-### 1. Which parking is most used?
+## Research questions
+
+### 1. How many park and ride parking spaces have been added in the past few years?
 **Variables:**
+[Open Data Parkeren: GEBRUIKSDOEL](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)<br>
+UsageId<br>
+AreaManagerId<br>
+AreaId<br>
+Location
+
+[GEO PenR](https://opendata.rdw.nl/Parkeren/GEO-PenR/6wzd-evwu)<br>
+UsageId<br>
+AreaManagerId<br>
+AreaId<br>
+Location
 
 **Assumptions:**
+I think there will be a fair amount of Park and Ride places in North-Holland. There will be one year where there are a lot of park and ride spaces have been added.
 
-### 2. On which days are parking garages/ places most used?
-**Variables:**
-
-**Assumptions:**
-
-### 3. Are the places with charging stations only used by electric cars?
+### 2. Which parking is most used?
 **Variables:**
 
 **Assumptions:**
