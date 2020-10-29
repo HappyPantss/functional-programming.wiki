@@ -29,6 +29,7 @@ Chelsea was starting a meeting in our support group. She was asking what we were
 
 ### Stand Ups :standing_person:
 
+# Week 2
 ## Day 6 - Monday 26-10-2020
 ### What did I do? :heavy_check_mark:
 
@@ -40,6 +41,16 @@ Chelsea was starting a meeting in our support group. She was asking what we were
 ### Stand Ups :standing_person:
 
 ## Day 8 - Wednesday 28-10-2020
+### What did I do? :heavy_check_mark:
+
+### Stand Ups :standing_person:
+
+## Day 9 - Thursday 29-10-2020
+### What did I do? :heavy_check_mark:
+Guest lecture from Selena from De Volkskrant. She explained us some things about how she visualizes the data she gets. Conversation with Chelsea, a student assistant. Gave Merlijn some peer-feedback. Updated my wiki after feedback from Merlijn and Laurens. I replaced the data and code from the survey to a separate directory.  Updated README after feedback from Laurens. Added Research, With Help From and resources to README.
+### Stand Ups :standing_person:
+
+## Day 10 - Friday 30-10-2020
 ### What did I do? :heavy_check_mark:
 
 ### Stand Ups :standing_person:
