@@ -26,9 +26,11 @@ let data =
 ```
 ## Functional programming in my code
 ### .map
+I used the following code to map and replace the data to valid hex codes. The data contained some dirty values like hex codes without a hashtag, some random white spaces, RGB codes and strings like 'blue'.
+
 ```Javascript
 // Arrow function eye colors
-const replaceAll = surveyAnswers.map(answer => answer[colomnName]
+const replaceAll = surveyAnswers.map(answer => answer[columnName]
     .replace("#", "")
     .replace(" ", "")
     .toUpperCase()
@@ -40,13 +42,18 @@ const replaceAll = surveyAnswers.map(answer => answer[colomnName]
     // Replace RGB for hex
     .replace("RGB", "")
     .replace(".", ",")
-    .replace(rgbCode, (rgbToHex(139,69,19))) // geef deze cijfers mee aan rgbToHex.. 139 = r, 69 = g, 19 = b
+    .replace(rgbCode, (rgbToHex(139,69,19))) // Give the numbers to rgbToHex.. 139 = r, 69 = g, 19 = b
     .replace("", "#")
 );
 ```
 
 ### .filter
+I filtered the data to see which colors were most common. 
+
+**Code:**
 ```Javascript
 let showBrown = replaceAll.filter(answer => answer === "#" + hexBrown);
 let showBlue = replaceAll.filter(answer => answer === "#" + hexBlue);
 ```
+
+**Outcome:**
