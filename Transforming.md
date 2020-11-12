@@ -1,6 +1,6 @@
 # Process
-[Survey data](https://github.com/HappyPantss/functional-programming/wiki/Fetching#first)
-[RDW data]()
+See the [Survey data](https://github.com/HappyPantss/functional-programming/wiki/Fetching#first)<br>
+See the[RDW data](https://github.com/HappyPantss/functional-programming/wiki/Transforming#rdw-data)
 
 ## Survey data
 The first tries were difficult for me. I had to load the JSON file in my JS/HTML.
